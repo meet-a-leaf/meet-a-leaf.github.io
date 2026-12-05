@@ -1,6 +1,6 @@
 ---
 title: "Meet a Leaf"
-subtitle: "Ecohydrologists answer your questions about water, plants, and everything in between."
+subtitle: "Learn more about the Ecohydrology Community!"
 listing:
   contents: posts
   sort: "date desc"
