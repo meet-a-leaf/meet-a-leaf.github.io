@@ -1,11 +1,10 @@
 ---
-title: "Meet a Leaf: FIRST LAST"
-author: "FIRST LAST, INSTITUTION"
-date: "YYYY-MM-DD"
-categories: [Year]
-image: "photo.jpg" 
-description: "Position & Affiliation"
-draft: true
+title: "Meet a Leaf: Brooke Dominici"
+author: "AGU Ecohydro TC"
+date: "2026-12-05"
+categories: [2026]
+image: "dominici.jpeg" 
+description: "PhD Student in Ecology and Conservation Biology at Texas A&M University"
 ---
 
 <!--
@@ -23,29 +22,30 @@ These comment lines don't show up on the website, so you can leave them if you w
 -->
 
 ::: {.headshot}
-![](photo.jpg)
+![](dominici.jpeg)
 :::
 
 ## What does ecohydrology mean to you?
 
-Answer 1 goes here.
+Ecohydrology is defined as the interdiciplinary study dedicated to understanding the interaction between hydrological processes and ecological systems. In my work, I look at how factors such as water availability, transport and distribution affect ecosystem health, vegetation responses, and the interconnection between soil, water and plants. By understanding these interactions, information can be provided for land management and water management decisions.
 
 ## What was your training to get to where you are now? (i.e., undergraduate training, graduate training, professional experience, etc.)
 
-Answer 2 goes here.
+During my undergraduate degree, I worked under Dr. Courtney Siegert in the Forest Hydrology and Soil Laboratory at Mississippi State University. Through this, I gained hands on experience in the field and laboratory with water quality analysis, soils analysis, and forest measurements. I am currently pursuing my PhD in the Wilcox Ecohydrology Lab under Dr. Bradford Wilcox. My graduate studies take a multi-scale approach to understanding interactions between soils, vegetation, surface water and groundwater interactions within the Post Oak Savannah of Texas. Throughout my academic career, I have attended training session in catchment science and stable isotope techniques, while also presenting at several conferences.
+
 
 ## How did you arrive at working in/thinking about ecohydrology? 
 
-Answer 3 goes here.
+I have been interested in understanding water interactions since I was younger, playing in the creeks and lakes at my family farm in MS. Once I got to Mississippi State University, I took a forest hydrology class with Dr. Courtney Siegert, which opened my eyes to how interesting water and ecosystem interactions could be. This experience inspired me to gain undergraduate research experience in ecohydrology and pursue a PhD.
 
 ## What do you see as an important emerging area of ecohydrology?
 
-Answer 4 goes here.
+One of the areas that I believe will continue to gain a lot of attention in ecohydrology is the response of ecosystems to increased climate variability and severe weather events. Given that patterns of precipitation have been changing and that droughts and severe rainfall events are occuring more frequently, it is necessary for us to be able to understand how these factors impact vegetation-soil-groundwater-surface water interactions.
 
 ## Is there an ecohydrology paper that you find particularly compelling? If so, please tell us about it. 
 
-Answer 5 goes here.
+One of my favorite that I have read recently is "Fill-and-Spill: A Process Description of Runoff Generation at the Scale of the Beholder" by McDonnell et al. I have been really into learning about the complexity of runoff generation lately and this paper has really helped with my understanding.
 
 ## Outside of research, what do you do for fun?
 
-Answer 6 goes here.
+Outside of research, I love to travel, read, bike, and bake. I enjoy going to concerts, and I am also a huge fan of watching college sports and formula one.
