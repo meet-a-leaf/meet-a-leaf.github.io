@@ -2,7 +2,7 @@
 title: "Welcome to the Meet a Leaf Blog"
 author: "AGU Ecohydrology TC"
 date: "2026-12-05"
-categories: [announcements] [2026]
+categories: [announcements, 2026]
 image: "leaf.svg"
 description: "What is this blog?"
 ---
