@@ -4,7 +4,6 @@ project:
   render:
     - "*.qmd"
     - "!README.md"
-    - "!HOW-TO-POST.md"
 
 website:
   title: "Meet a Leaf"
