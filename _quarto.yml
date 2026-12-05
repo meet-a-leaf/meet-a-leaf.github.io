@@ -12,10 +12,10 @@ website:
   site-url: "https://meet-a-leaf.github.io"
   navbar:
     left:
-      - href: index.qmd
-        text: Posts
       - href: about.qmd
         text: About
+      - href: index.qmd
+        text: Posts
     right:
       - icon: rss
         href: index.xml
