@@ -1,0 +1,51 @@
+---
+title: "Meet a Leaf: FIRST LAST"
+author: "FIRST LAST, INSTITUTION"
+date: "YYYY-MM-DD"
+categories: [Year]
+image: "photo.jpg" 
+description: "Position & Affiliation"
+draft: true
+---
+
+<!--
+HOW TO USE THIS TEMPLATE
+1. Create a new folder and call it "YYYY-MM-DD-lastname" (no quotation marks)
+2. In this folder, create a markdown file and call it "index.qmd" in RStudio or some other program of your choosing.
+3. Copy and paste everything in this file to that newly created markdown file. 
+4. Replace all the information above. You'll need to keep the quotation marks around the words.
+5. Upload the person's photo into the SAME folder. Lowercase name, no spaces or any other special characters.
+6. Change the photo file name in 2 places. There's one above and one below. 
+7. Paste each of their responses below.
+8. When it's ready to go live, you can delete the line "draft: true" above.
+9. Add the folder to within the "posts" folder in the github repository. 
+These comment lines don't show up on the website, so you can leave them if you want.
+-->
+
+::: {.headshot}
+![](photo.jpg)
+:::
+
+## What does ecohydrology mean to you?
+
+Answer 1 goes here.
+
+## What was your training to get to where you are now? (i.e., undergraduate training, graduate training, professional experience, etc.)
+
+Answer 2 goes here.
+
+## How did you arrive at working in/thinking about ecohydrology? 
+
+Answer 3 goes here.
+
+## What do you see as an important emerging area of ecohydrology?
+
+Answer 4 goes here.
+
+## Is there an ecohydrology paper that you find particularly compelling? If so, please tell us about it. 
+
+Answer 5 goes here.
+
+## Outside of research, what do you do for fun?
+
+Answer 6 goes here.
