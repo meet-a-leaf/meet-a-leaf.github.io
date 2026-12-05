@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "!README.md"
+    - "!HOW-TO-POST.md"
+
+website:
+  title: "Meet a Leaf"
+  description: "Learn more about the Ecohydrology Community"
+  site-url: "https://meet-a-leaf.github"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Posts
+      - href: about.qmd
+        text: About
+    right:
+      - icon: rss
+        href: index.xml
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+    css: styles.css
+    toc: false

@@ -1,0 +1,16 @@
+---
+title: "Welcome to the Meet a Leaf Blog"
+author: "AGU Ecohydrology TC"
+date: "2026-12-05"
+categories: [announcements]
+image: "leaf.svg"
+description: "What is this blog?"
+---
+
+![](leaf.svg){width=160px fig-align="center"}
+
+Welcome to **Meet a Leaf**!
+
+## We're back!
+
+The Meet a Leaf Blog is back in action! Stay tuned with how to participate and be featured!

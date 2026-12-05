@@ -1,0 +1,38 @@
+---
+title: "Meet a Leaf: FIRST LAST"
+author: "FIRST LAST, INSTITUTION"
+date: "YYYY-MM-DD"
+categories: [TOPIC1, TOPIC2]
+image: "photo.jpg"
+description: "ONE SENTENCE about this person or their research."
+draft: true
+---
+
+<!--
+HOW TO USE THIS TEMPLATE
+1. Copy everything in this file.
+2. Create a new file named posts/YYYY-MM-DD-lastname/index.qmd and paste.
+3. Replace every ALL-CAPS placeholder above. Keep the quotation marks!
+4. Upload the person's photo into the SAME folder. Lowercase name, no spaces.
+5. Paste each question and answer below.
+6. When it's ready to go live, DELETE the line "draft: true" above.
+These gray comment lines don't show up on the website, so you can leave them.
+-->
+
+::: {.headshot}
+![](photo.jpg)
+:::
+
+*BIO: one or two sentences, e.g., "Jane Smith is an assistant professor at the University of Somewhere who studies how trees use groundwater."*
+
+## QUESTION 1 GOES HERE?
+
+Answer 1 goes here.
+
+## QUESTION 2 GOES HERE?
+
+Answer 2 goes here.
+
+## QUESTION 3 GOES HERE?
+
+Answer 3 goes here.
