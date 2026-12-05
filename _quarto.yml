@@ -9,7 +9,7 @@ project:
 website:
   title: "Meet a Leaf"
   description: "Learn more about the Ecohydrology Community"
-  site-url: "https://meet-a-leaf.github"
+  site-url: "https://meet-a-leaf.github.io"
   navbar:
     left:
       - href: index.qmd
