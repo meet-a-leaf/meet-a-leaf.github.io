@@ -3,3 +3,5 @@ title: "About Meet a Leaf"
 ---
 
 **Meet a Leaf** is a blog where ecohydrologists share responses to a set of questions.
+
+This blog is managed by the AGU Ecohydrology Technical Committee. If you're interested in being featured or would like to nominate someone, please reach out to meetaleaf.blog@gmail.com
