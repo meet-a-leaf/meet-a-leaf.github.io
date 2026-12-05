@@ -9,7 +9,7 @@ description: "What is this blog?"
 
 ![](leaf.svg){width=250px fig-align="center"}
 
-Welcome to **Meet a Leaf**!
+Welcome back to the **Meet a Leaf Blog**!
 
 ## We're back!
 
